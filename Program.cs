@@ -16,15 +16,23 @@
             while (UserGuess != NumGuess)
             {
                 Console.WriteLine("Guessed wrong");
+                Console.Write("Guess again: ");
+                int.TryParse( Console.ReadLine(), out UserGuess);
+                Console.WriteLine();
 
                 if (UserGuess > NumGuess)
                 {
                     Console.WriteLine("Too high of a guess");
+                    Console.WriteLine();
 
                 }
-
+                else if (UserGuess < NumGuess)
+                {
+                    Console.WriteLine("Too low of a guess");
+                    Console.WriteLine();
+                }
             }
-            
+            Console.WriteLine("U guessed it right!!");
         }
     }
 }
